@@ -1,0 +1,63 @@
+{
+  "startRoom": "FarmOutside",
+  "playerX": 240.0,
+  "hasWeapon": true,
+  "target": {
+    "variant": 0,
+    "x": 760.0,
+    "yOffset": -38.0,
+    "room": "FarmBedroom",
+    "appearance": 0,
+    "headX": 645.0,
+    "blanketOnBed": true,
+    "bloodCleaned": false,
+    "mopHidden": false
+  },
+  "props": [
+    { "type": "FarmGate", "room": "FarmOutside", "x": 85.0, "w": 65.0, "h": 110.0, "label": "За амбар" },
+    { "type": "BarnDoor", "room": "FarmOutside", "x": 300.0, "w": 90.0, "h": 175.0, "label": "Амбар" },
+    { "type": "BasementHatch", "room": "FarmOutside", "x": 520.0, "w": 80.0, "h": 35.0, "label": "Подвал" },
+    { "type": "FarmHouseDoor", "room": "FarmOutside", "x": 720.0, "w": 84.0, "h": 170.0, "label": "Вход в дом" },
+    { "type": "HouseBurnSpot", "room": "FarmOutside", "x": 815.0, "w": 75.0, "h": 140.0, "label": "Стена дома" },
+    { "type": "BedroomWindowSpot", "room": "FarmOutside", "x": 900.0, "w": 75.0, "h": 160.0, "label": "Окно спальни" },
+    { "type": "FarmCarTrunk", "room": "FarmOutside", "x": 1030.0, "w": 70.0, "h": 60.0, "label": "Багажник" },
+
+    { "type": "SledgehammerSpot", "room": "FarmBackyard", "x": 140.0, "w": 50.0, "h": 40.0, "label": "Кувалда" },
+    { "type": "FarmDecor", "room": "FarmBackyard", "x": 270.0, "w": 150.0, "h": 95.0, "label": "Tractor" },
+    { "type": "FarmDecor", "room": "FarmBackyard", "x": 560.0, "w": 90.0, "h": 65.0, "label": "Well" },
+    { "type": "FarmDecor", "room": "FarmBackyard", "x": 820.0, "w": 65.0, "h": 130.0, "label": "Scarecrow" },
+    { "type": "FarmGate", "room": "FarmBackyard", "x": 1120.0, "w": 65.0, "h": 110.0, "label": "Ко двору" },
+
+    { "type": "BarnDoor", "room": "FarmBarn", "x": 140.0, "w": 90.0, "h": 175.0, "label": "Выход" },
+    { "type": "FarmDecor", "room": "FarmBarn", "x": 270.0, "w": 110.0, "h": 50.0, "label": "MeatHooks" },
+    { "type": "PigPen", "room": "FarmBarn", "x": 420.0, "w": 220.0, "h": 85.0, "label": "Загон со свиньями" },
+    { "type": "BarnTable", "room": "FarmBarn", "x": 860.0, "w": 110.0, "h": 65.0, "label": "Стол" },
+    { "type": "HayloftLadder", "room": "FarmBarn", "x": 1040.0, "w": 70.0, "h": 180.0, "label": "На сеновал" },
+
+    { "type": "HayloftLadder", "room": "FarmHayloft", "x": 140.0, "w": 70.0, "h": 180.0, "label": "Вниз в амбар" },
+    { "type": "FarmDecor", "room": "FarmHayloft", "x": 420.0, "w": 160.0, "h": 95.0, "label": "Haystack" },
+    { "type": "FarmDecor", "room": "FarmHayloft", "x": 760.0, "w": 180.0, "h": 110.0, "label": "Haystack" },
+
+    { "type": "BasementHatch", "room": "FarmBasement", "x": 140.0, "w": 84.0, "h": 170.0, "label": "Наверх" },
+    { "type": "FarmDecor", "room": "FarmBasement", "x": 380.0, "w": 110.0, "h": 75.0, "label": "Barrels" },
+    { "type": "LadderSpot", "room": "FarmBasement", "x": 760.0, "w": 70.0, "h": 120.0, "label": "Лестница" },
+
+    { "type": "FarmHouseDoor", "room": "FarmHouse1", "x": 140.0, "w": 84.0, "h": 170.0, "label": "Выход" },
+    { "type": "FarmDecor", "room": "FarmHouse1", "x": 340.0, "w": 70.0, "h": 65.0, "label": "Trophies" },
+    { "type": "FarmKitchenDoor", "room": "FarmHouse1", "x": 520.0, "w": 84.0, "h": 170.0, "label": "На кухню" },
+    { "type": "HouseStairs2", "room": "FarmHouse1", "x": 920.0, "w": 95.0, "h": 175.0, "label": "Лестница на 2 этаж" },
+
+    { "type": "FarmKitchenDoor", "room": "FarmKitchen", "x": 140.0, "w": 84.0, "h": 170.0, "label": "В коридор" },
+    { "type": "FarmDecor", "room": "FarmKitchen", "x": 440.0, "w": 95.0, "h": 85.0, "label": "FarmStove" },
+    { "type": "FarmDecor", "room": "FarmKitchen", "x": 760.0, "w": 120.0, "h": 65.0, "label": "Barrels" },
+
+    { "type": "HouseStairs2", "room": "FarmHouse2", "x": 140.0, "w": 95.0, "h": 175.0, "label": "Вниз" },
+    { "type": "FarmDecor", "room": "FarmHouse2", "x": 460.0, "w": 70.0, "h": 65.0, "label": "Trophies" },
+    { "type": "BedroomDoor", "room": "FarmHouse2", "x": 960.0, "w": 84.0, "h": 170.0, "label": "Дверь в спальню" },
+
+    { "type": "BedroomWindowSpot", "room": "FarmBedroom", "x": 180.0, "w": 75.0, "h": 160.0, "label": "Окно" },
+    { "type": "BedroomSafe", "room": "FarmBedroom", "x": 450.0, "w": 70.0, "h": 75.0, "label": "Сейф" },
+    { "type": "Bed", "room": "FarmBedroom", "x": 680.0, "w": 220.0, "h": 54.0, "label": "Кровать", "flag1": true },
+    { "type": "BedroomDoor", "room": "FarmBedroom", "x": 920.0, "w": 84.0, "h": 170.0, "label": "В коридор" }
+  ]
+}
